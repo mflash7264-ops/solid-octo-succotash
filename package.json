@@ -10,7 +10,7 @@
     "eslint": "8.13.0",
     "eslint-config-prettier": "8.5.0",
     "eslint-plugin-prettier": "4.0.0",
-    "gulp": "4.0.2",
+    "gulp": "5.0.1",
     "gulp-autoprefixer": "7.0.1",
     "gulp-babel": "8.0.0",
     "gulp-bower": "0.0.15",
