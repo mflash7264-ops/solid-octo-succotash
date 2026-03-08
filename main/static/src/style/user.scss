@@ -1,0 +1,12 @@
+.user-list {
+  .name {
+    label {
+      margin-bottom: 0;
+      img {
+        border: 1px solid $hr-border-color;
+        padding: 2px;
+        border-radius: 4px;
+      }
+    }
+  }
+}
